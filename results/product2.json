@@ -1,0 +1,82 @@
+[
+  {
+    "product": "product 2",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MFD. &\n8\nNO: SEE\nUxileve\nABOVE|\nEXPIRY 36 MONTHS FROM\nMANUFACTURED\nLEVERCARE QUERY / FEEDBACK,\nTOLLFREE; 1800-10-22-221,\nPO BOX T4760, MUMBAI 400 099,\nLEVER CARE@UNILEVER COM\nIlel Vol, When Packei\n400",
+        "has_pin": true,
+        "pin": "901030",
+        "confidence": 0.85,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 24.0,
+        "unit": "g",
+        "source": "same_line",
+        "raw": "249",
+        "multipack": null,
+        "confidence": 0.6177635645172508,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": null,
+        "email": "2023.@VASELINE.IS",
+        "has_phone": false,
+        "has_email": true,
+        "confidence": 0.7,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "raw": "01/25",
+        "unanchored": true,
+        "confidence": 0.21984850326579458,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "manufacturer": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "manufacture_date": "back.jpeg"
+    },
+    "fields_found": 4,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 136.79
+  }
+]

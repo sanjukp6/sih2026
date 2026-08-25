@@ -1,0 +1,90 @@
+[
+  {
+    "product": "1",
+    "faces": [
+      "back.jpeg",
+      "down.jpeg",
+      "front.jpeg",
+      "side1.jpeg",
+      "side2.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "batch_no": {
+        "found": true,
+        "value": "F13",
+        "raw": "lot No. F13",
+        "confidence": 0.4918112769897875,
+        "variant": "denoised:easyocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 60.7,
+        "unit": "g",
+        "source": "same_line",
+        "raw": "60.7 9",
+        "multipack": {
+          "raw": "22 gx6 "
+        },
+        "confidence": 0.9167615525705637,
+        "variant": "enhanced:easyocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "FERRERO INDA PVT. LTD. Regd. Off. & Factory:\nPlot No. F13, MIDC, Baramati, District Pune - 413133, Maharashtra, India.\nSssat\nNET WEIGHT:\n132 9\n(22 gx 6 NJ\nImporter Lic. No.\n10013022001381\nContact Cons",
+        "has_pin": true,
+        "pin": "413133",
+        "confidence": 0.85,
+        "variant": "original:easyocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "POLAND",
+        "raw": "COUNTRY OFORIGIN: POLAND CPCB Reg",
+        "confidence": 0.6078898911922781,
+        "variant": "original:easyocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": null,
+        "email": "india@ferrero.com",
+        "has_phone": false,
+        "has_email": true,
+        "confidence": 0.7,
+        "variant": "original:easyocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "batch_no": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "consumer_care": "back.jpeg"
+    },
+    "fields_found": 4,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 224.75
+  }
+]

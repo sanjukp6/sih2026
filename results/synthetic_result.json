@@ -1,0 +1,101 @@
+[
+  {
+    "image": "_synthetic_test.png",
+    "engine": "easyocr",
+    "variants_ocr": {
+      "original": 21,
+      "rectified": 19,
+      "enhanced": 21
+    },
+    "perspective_corners": [
+      [
+        9.0,
+        9.0
+      ],
+      [
+        891.0,
+        9.0
+      ],
+      [
+        891.0,
+        1191.0
+      ],
+      [
+        9.0,
+        1191.0
+      ]
+    ],
+    "fields": {
+      "mrp": {
+        "found": true,
+        "value": "45.00",
+        "format_ok": true,
+        "raw": "MRP ₹ 45.00 (Incl. of all taxes",
+        "confidence": 0.7410341840947208,
+        "variant": "enhanced"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 250.0,
+        "unit": "g",
+        "source": "anchored",
+        "raw": "250 9",
+        "multipack": null,
+        "confidence": 0.8978736772684942,
+        "variant": "rectified"
+      },
+      "manufacture_date": {
+        "month": 6,
+        "year": 2026,
+        "raw": "MFG: 06/2026",
+        "confidence": 0.9951917163013092,
+        "found": true,
+        "variant": "original"
+      },
+      "best_before": {
+        "month": 12,
+        "year": 2026,
+        "raw": "Best Before: 12/2026",
+        "confidence": 0.6475103868671495,
+        "found": true,
+        "variant": "rectified"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "India",
+        "raw": "Made in India",
+        "confidence": 0.6730606673972217,
+        "variant": "enhanced"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Manufactured byः\nAcme Foods Pvt. Ltd.\nPlot 12 Food Park MIDC\nNavi Mumbai, Maharashtra 400703\nCustomer Care: 1800-123-4567\ncare@acmefoods in\nUnit\n₹ 0.\nDDDD\nshare your feedback\n10 N\n25 g\nprice:\n.18/9",
+        "has_pin": true,
+        "pin": "400703",
+        "confidence": 0.85,
+        "variant": "original"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-123-4567",
+        "email": "care@acmefoods.in",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 0.18,
+        "per_unit": "g",
+        "raw": "₹ 0.\nshare your feedback\n10 Nx 25 g\nprice:\n.18/9",
+        "confidence": 0.9667396575835552,
+        "variant": "rectified"
+      }
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 49.73
+  }
+]

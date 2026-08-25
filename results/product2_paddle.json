@@ -1,0 +1,99 @@
+[
+  {
+    "product": "product 2",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "paddleocr",
+    "fields": {
+      "manufacturer": {
+        "found": true,
+        "raw": "MKTD.BYLIC.USER\nHINDUSTANUNILEVER LIMITED(HUL).HUL2023\nVASELINE IS THE REGISTERED TRADE MARK OF UNILEVER PLC.\nMFG.BY HINDUSTAN UNILEVER LTD.,\nUNIT-8,PLOT NO.1-1-H)SEC.-1A\nSIDCUL,RANIPUR,HARIDWAR 24940",
+        "has_pin": true,
+        "pin": "249403",
+        "confidence": 0.85,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 10,
+        "year": 2022,
+        "raw": "10-22",
+        "unanchored": true,
+        "confidence": 0.941021740436554,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADE ININDIA",
+        "confidence": 0.9643664360046387,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "1-1-H",
+        "raw": "LOT NO.1-1-H",
+        "confidence": 0.9228909611701965,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 400.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "400 ml",
+        "multipack": null,
+        "confidence": 0.964190661907196,
+        "when_packed_qualifier": true,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-10-22-221",
+        "email": "LEVER.CARE@UNILEVER.COM",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacturer": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "consumer_care": "back.jpeg"
+    },
+    "fields_found": 5,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R11(4)/Third Schedule",
+        "type": "when_packed_qualifier",
+        "detail": "Legal only for soaps, lotions, non-milk cream, camphor"
+      }
+    ],
+    "elapsed_sec": 70.44
+  }
+]

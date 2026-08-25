@@ -1,0 +1,2 @@
+filename,mrp,net_quantity_value,net_quantity_unit,manufacture_month,manufacture_year,best_before,origin,has_pin,consumer_phone,consumer_email,unit_price_value,unit_price_per,notes
+_synthetic_test.png,45.00,250,g,6,2026,12/2026,India,y,1800-123-4567,care@acmefoods.in,0.18,g,synthetic test label

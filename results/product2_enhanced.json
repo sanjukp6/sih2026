@@ -1,0 +1,107 @@
+[
+  {
+    "product": "product 2",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADEIN INDIA",
+        "confidence": 0.6908937077708306,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MKTD BYLIC USER\nHINDUSTAN UNILEVER LINITED (HUL). @HUL 2023.\n@ VASELINE IS THE REGISTERED TRADE MARK OF UNILEVER PLC.\nMFG. BYHINDUSTANUNILEVER LTD.,\nUNIT\n8, PLOT NO. 1-(1-H), SEC.-1A,\nSIDCUL, RANIPUR,",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 400.0,
+        "unit": "ml",
+        "source": "anchored_next_line",
+        "raw": "Ilel Vol, When Packei | 400",
+        "multipack": null,
+        "confidence": 0.803810948571695,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "470",
+        "format_ok": true,
+        "raw": "\n470]-",
+        "source": "inkjet_assembly",
+        "confidence": 0.5,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "raw": "01/25",
+        "unanchored": true,
+        "confidence": 0.21984850326579458,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": true,
+        "value": "817",
+        "raw": "#01/25 817",
+        "source": "inkjet",
+        "confidence": 0.5014475932694609,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-10-22-221",
+        "email": "2023.@VASELINE.IS",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "found": true,
+        "relative": "36 MONTHS",
+        "months": 36,
+        "years": null,
+        "raw": "EXPIRY 36 MONTHS",
+        "confidence": 0.7691878930997395,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "country_of_origin": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "mrp": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "best_before": "back.jpeg"
+    },
+    "fields_found": 7,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 156.56
+  }
+]

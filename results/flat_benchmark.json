@@ -1,0 +1,293 @@
+[
+  {
+    "product": "product 1",
+    "faces": [
+      "back.jpeg",
+      "cap.jpeg",
+      "front.jpeg",
+      "side 1 (1).jpeg",
+      "side 2.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "consumer_care": {
+        "found": true,
+        "phone": "9017101902",
+        "email": null,
+        "has_phone": true,
+        "has_email": false,
+        "confidence": 0.7,
+        "variant": "upscaled",
+        "face": "side 1 (1).jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "30.10",
+        "format_ok": true,
+        "raw": "MR.P\nRS. 30 . 10",
+        "confidence": 0.9997842149552791,
+        "variant": "original",
+        "face": "cap.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "6A40011",
+        "raw": "8.N0 . 6A40011",
+        "confidence": 0.7451229580926109,
+        "variant": "enhanced",
+        "face": "cap.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "YFD - JAN .26",
+        "confidence": 0.27837601651165866,
+        "found": true,
+        "variant": "original",
+        "face": "cap.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MId by CIPLALTD\nSP 917 9la Phaso Ill HIICO\nIndustial Aroa, Bhiwadi,\nDlsut Alwar (ajasthan)\nwill",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 12,
+        "year": 2027,
+        "raw": "EXP .DEC . 27",
+        "confidence": 0.7346077587243715,
+        "found": true,
+        "variant": "enhanced",
+        "face": "cap.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 10.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "10 ml",
+        "multipack": null,
+        "confidence": 0.7831380689614975,
+        "variant": "upscaled",
+        "face": "side 2.jpeg"
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "side 1 (1).jpeg",
+      "mrp": "cap.jpeg",
+      "batch_no": "cap.jpeg",
+      "manufacture_date": "cap.jpeg",
+      "manufacturer": "back.jpeg",
+      "best_before": "cap.jpeg",
+      "net_quantity": "side 2.jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R6(2)",
+        "type": "consumer_care_missing_email",
+        "detail": "Phone found but e-mail missing (mandatory since 01.01.2016)"
+      }
+    ],
+    "elapsed_sec": 302.19
+  },
+  {
+    "product": "product 2",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-10-22-221",
+        "email": "2023.@VASELINE.IS",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "470",
+        "format_ok": true,
+        "raw": "\n470]-",
+        "source": "inkjet_assembly",
+        "confidence": 0.5,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "817",
+        "raw": "#01/25 817",
+        "source": "inkjet",
+        "confidence": 0.5014475932694609,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "raw": "01/25",
+        "unanchored": true,
+        "confidence": 0.21984850326579458,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADEIN INDIA",
+        "confidence": 0.6908937077708306,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MKTD BYLIC USER\nHINDUSTAN UNILEVER LINITED (HUL). @HUL 2023.\n@ VASELINE IS THE REGISTERED TRADE MARK OF UNILEVER PLC.\nMFG. BYHINDUSTANUNILEVER LTD.,\nUNIT\n8, PLOT NO. 1-(1-H), SEC.-1A,\nSIDCUL, RANIPUR,",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "found": true,
+        "relative": "36 MONTHS",
+        "months": 36,
+        "years": null,
+        "raw": "EXPIRY 36 MONTHS",
+        "confidence": 0.7691878930997395,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 400.0,
+        "unit": "ml",
+        "source": "anchored_next_line",
+        "raw": "Ilel Vol, When Packei | 400",
+        "multipack": null,
+        "confidence": 0.803810948571695,
+        "variant": "original",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "back.jpeg",
+      "mrp": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "best_before": "back.jpeg",
+      "net_quantity": "back.jpeg"
+    },
+    "fields_found": 7,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 104.09
+  },
+  {
+    "product": "product 3",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": true,
+        "value": "115",
+        "format_ok": null,
+        "raw": "115 9 + 53/ml",
+        "source": "inkjet_usp_pair",
+        "confidence": 0.45,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "01/26",
+        "unanchored": true,
+        "confidence": 0.2698767775867599,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2029,
+        "raw": "01/29",
+        "source": "inkjet_block",
+        "confidence": 0.9684805618389527,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 75.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "75ml",
+        "multipack": null,
+        "confidence": 0.2076169103384018,
+        "variant": "original",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "mrp": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "best_before": "back.jpeg",
+      "net_quantity": "back.jpeg"
+    },
+    "fields_found": 4,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 77.22
+  }
+]
