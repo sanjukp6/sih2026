@@ -1,0 +1,127 @@
+[
+  {
+    "product": "28",
+    "faces": [
+      "back.jpeg",
+      "down.jpeg",
+      "fron.jpeg",
+      "side.jpeg",
+      "side2.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "mrp": {
+        "found": true,
+        "value": "3895.00",
+        "format_ok": true,
+        "raw": "MRP | 3895.00",
+        "source": "split_line",
+        "confidence": 0.7318084686994553,
+        "variant": "sharpened:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "9599227343",
+        "email": null,
+        "has_phone": true,
+        "has_email": false,
+        "confidence": 0.7,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 2,
+        "year": 2025,
+        "raw": "MfgDale.Feb-2025",
+        "confidence": 0.8802556991577148,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "XY202SA",
+        "raw": "BatchNo.XY202SA",
+        "confidence": 0.8997444622218609,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Manufactured byThe Body Shop Int'iLTD,\nLitlehamptonWesiSussexBN176LS.UK\nMadein Thailand",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.8,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg",
+        "cross_face_agreement": 2
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2028,
+        "raw": "UseBefore-Jan-2028",
+        "confidence": 0.9047962725162506,
+        "found": true,
+        "variant": "sharpened:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "THAILAND",
+        "raw": "MADE IN THAILAND FOR",
+        "confidence": 0.99,
+        "variant": "denoised:rapidocr",
+        "face": "down.jpeg",
+        "cross_face_agreement": 2
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 30.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "30ml",
+        "multipack": null,
+        "confidence": 0.99,
+        "variant": "original:rapidocr",
+        "face": "fron.jpeg",
+        "cross_face_agreement": 2
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 129.84,
+        "per_unit": "ml",
+        "raw": "USP129.84/ml",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "mrp": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "best_before": "back.jpeg",
+      "country_of_origin": "down.jpeg",
+      "net_quantity": "fron.jpeg",
+      "unit_sale_price": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['30.0ml (back.jpeg)', '12.0m (down.jpeg)', '30.0ml (fron.jpeg)']"
+      },
+      {
+        "rule": "R6(2)",
+        "type": "consumer_care_missing_email",
+        "detail": "Phone found but e-mail missing (mandatory since 01.01.2016)"
+      }
+    ],
+    "elapsed_sec": 62.17
+  }
+]

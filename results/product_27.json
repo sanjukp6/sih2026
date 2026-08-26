@@ -1,0 +1,118 @@
+[
+  {
+    "product": "27",
+    "faces": [
+      "back.jpeg",
+      "fron.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "best_before": {
+        "month": 1,
+        "year": 2030,
+        "raw": "10-30",
+        "conf": 0.8920294248904937,
+        "confidence": 0.8920294248904937,
+        "found": true,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "7116384102",
+        "email": "customercomplaint.miniso@gmail.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "60.00",
+        "format_ok": true,
+        "raw": "MRP:Rs.60.00(inc.ofalltaxes",
+        "confidence": 0.9052931841077476,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 60.0,
+        "per_unit": "N",
+        "raw": "₹ 60.0 / N (derived from MRP ₹60.0 / 1.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "See",
+        "raw": "Batch No:See",
+        "confidence": 0.8225269788189938,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 20.0,
+        "unit": "g",
+        "source": "anchored_same_line",
+        "raw": "20g",
+        "multipack": null,
+        "confidence": 0.9203601916631062,
+        "variant": "original:rapidocr",
+        "face": "fron.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Marketed By Miniso Life Style Pvt.Ltd,Spring House Co-working. 6th Floor,Unit No.\nForanyconsumerqueries,feedbackorComplaints,contactourCustomercareons\nCall Telephone+910124-4000921\nEmail:customercompl",
+        "has_pin": true,
+        "pin": "910124",
+        "confidence": 0.85,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADEININDIA",
+        "confidence": 0.8759657541910807,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2023,
+        "raw": "07/2023",
+        "conf": 0.8076480206321267,
+        "confidence": 0.8076480206321267,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "best_before": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "mrp": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "net_quantity": "fron.jpeg",
+      "manufacturer": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "manufacture_date": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['1.0N (back.jpeg)', '20.0g (fron.jpeg)']"
+      }
+    ],
+    "elapsed_sec": 12.7
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "product": "product 1",
+    "faces": [
+      "back.jpeg",
+      "cap.jpeg",
+      "front.jpeg",
+      "side 1 (1).jpeg",
+      "side 2.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "consumer_care": {
+        "found": true,
+        "phone": "9017101902",
+        "email": null,
+        "has_phone": true,
+        "has_email": false,
+        "confidence": 0.7,
+        "variant": "upscaled",
+        "face": "side 1 (1).jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 10.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "10 ml",
+        "multipack": null,
+        "confidence": 0.8093732386440532,
+        "variant": "enhanced",
+        "face": "side 2.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "6A40011",
+        "raw": "8.N0 . 6A40011",
+        "confidence": 0.7451229580926109,
+        "variant": "enhanced",
+        "face": "cap.jpeg"
+      },
+      "best_before": {
+        "month": 12,
+        "year": 2027,
+        "raw": "EXP .DEC . 27",
+        "confidence": 0.7346077587243715,
+        "found": true,
+        "variant": "enhanced",
+        "face": "cap.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MId by CIPLALTD\nSP 917 9la Phaso Ill HIICO\nIndustial Aroa, Bhiwadi,\nDlsut Alwar (ajasthan)\nwill",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "YFD - JAN .26",
+        "confidence": 0.27837601651165866,
+        "found": true,
+        "variant": "original",
+        "face": "cap.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "30.10",
+        "format_ok": true,
+        "raw": "MR.P\nRS. 30 . 10",
+        "confidence": 0.9997842149552791,
+        "variant": "original",
+        "face": "cap.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "side 1 (1).jpeg",
+      "net_quantity": "side 2.jpeg",
+      "batch_no": "cap.jpeg",
+      "best_before": "cap.jpeg",
+      "manufacturer": "back.jpeg",
+      "manufacture_date": "cap.jpeg",
+      "mrp": "cap.jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R6(2)",
+        "type": "consumer_care_missing_email",
+        "detail": "Phone found but e-mail missing (mandatory since 01.01.2016)"
+      }
+    ],
+    "elapsed_sec": 253.55
+  }
+]

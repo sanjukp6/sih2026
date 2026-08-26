@@ -1,0 +1,114 @@
+[
+  {
+    "product": "18",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg",
+      "side.jpeg",
+      "top.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "consumer_care": {
+        "found": true,
+        "phone": "18001031644\n",
+        "email": "daburcares@dabur.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 23.0,
+        "unit": "g",
+        "source": "anchored_same_line",
+        "raw": "23g",
+        "multipack": null,
+        "confidence": 0.8468064708369119,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "36.00",
+        "format_ok": true,
+        "raw": "\nRs36.00",
+        "source": "embedded_price",
+        "confidence": 0.85,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MadeinIndia",
+        "confidence": 0.8284156780976516,
+        "variant": "upscaled:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2010,
+        "raw": "07/10",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2006,
+        "raw": "01/06",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 1.57,
+        "per_unit": "g",
+        "raw": "₹ 1.57 / g (derived from MRP ₹36.0 / 23.0g)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Dabur India Ltd.,Unit ll, Lane No.3\n23g\nmmu-181133.\nRs₹36·00\nJK00971\n04/26\n03/28\n81901207037955\nPWMReg.NO.-BO-15-000-07-AAACD0474C-22",
+        "has_pin": true,
+        "pin": "181133",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "mrp": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "best_before": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "manufacturer": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['23.0g (back.jpeg)', '12.0mg (side.jpeg)']"
+      }
+    ],
+    "elapsed_sec": 26.92
+  }
+]

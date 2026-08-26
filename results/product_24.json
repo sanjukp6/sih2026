@@ -1,0 +1,107 @@
+[
+  {
+    "product": "24",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg",
+      "side1.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 1.0,
+        "unit": "N",
+        "source": "anchored_same_line",
+        "raw": "1N",
+        "multipack": null,
+        "confidence": 0.836918266756194,
+        "variant": "enhanced:rapidocr",
+        "face": "side1.jpeg"
+      },
+      "manufacture_date": {
+        "month": 10,
+        "year": 2023,
+        "raw": "Manufactured in:Oct2023",
+        "confidence": 0.9126533046364784,
+        "found": true,
+        "variant": "sharpened:rapidocr",
+        "face": "side1.jpeg"
+      },
+      "best_before": {
+        "month": 10,
+        "year": 2023,
+        "raw": "Oct2023",
+        "conf": 0.9126533046364784,
+        "confidence": 0.99,
+        "found": true,
+        "variant": "sharpened:rapidocr",
+        "face": "side1.jpeg",
+        "cross_face_agreement": 2
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "logosareregisteredtrademarksor\ntrademarksofSeikoEpson\nCorporation.\nSEIKOEPSONCORPORATION\nAddress:3-5.Owa3-chome,\nSuwa-shi,Nagano-ken\n392-8502Japan\nMadeinPhillippines\nC13T00V198\n65ml\nBest before\n10.20",
+        "has_pin": true,
+        "pin": "890604",
+        "confidence": 0.85,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "PHILIPPINES",
+        "raw": "Madein Philippines",
+        "confidence": 0.8938571936205814,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "8004250011",
+        "email": "Emal.service@eid.epson.co.in",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.99,
+        "variant": "original:rapidocr",
+        "face": "side1.jpeg",
+        "cross_face_agreement": 2
+      },
+      "batch_no": {
+        "found": true,
+        "value": "GAOGRN",
+        "raw": "Lot\nGAOGRN",
+        "confidence": 0.7877747927393232,
+        "variant": "denoised:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "net_quantity": "side1.jpeg",
+      "manufacture_date": "side1.jpeg",
+      "best_before": "side1.jpeg",
+      "manufacturer": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "consumer_care": "side1.jpeg",
+      "batch_no": "back.jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['65.0ml (back.jpeg)', '1.0N (side1.jpeg)']"
+      }
+    ],
+    "elapsed_sec": 20.93
+  }
+]

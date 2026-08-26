@@ -1,0 +1,53 @@
+[
+  {
+    "product": "20",
+    "faces": [
+      "back.jpeg",
+      "fron.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {},
+    "fields_found": 0,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 12.4
+  }
+]

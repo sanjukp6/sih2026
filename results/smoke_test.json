@@ -1,0 +1,325 @@
+{
+  "summary": {
+    "products_total": 3,
+    "products_ok": 3,
+    "products_error": 0,
+    "field_recall": {
+      "mrp": {
+        "found": 1,
+        "total": 3,
+        "recall_pct": 33.3,
+        "avg_conf": 0.45
+      },
+      "net_quantity": {
+        "found": 2,
+        "total": 3,
+        "recall_pct": 66.7,
+        "avg_conf": 0.923
+      },
+      "manufacture_date": {
+        "found": 2,
+        "total": 3,
+        "recall_pct": 66.7,
+        "avg_conf": 0.495
+      },
+      "best_before": {
+        "found": 0,
+        "total": 3,
+        "recall_pct": 0.0,
+        "avg_conf": 0.0
+      },
+      "country_of_origin": {
+        "found": 3,
+        "total": 3,
+        "recall_pct": 100.0,
+        "avg_conf": 0.79
+      },
+      "manufacturer": {
+        "found": 2,
+        "total": 3,
+        "recall_pct": 66.7,
+        "avg_conf": 0.725
+      },
+      "consumer_care": {
+        "found": 3,
+        "total": 3,
+        "recall_pct": 100.0,
+        "avg_conf": 0.767
+      },
+      "unit_sale_price": {
+        "found": 1,
+        "total": 3,
+        "recall_pct": 33.3,
+        "avg_conf": 0.75
+      }
+    },
+    "overall_recall_pct": 58.3
+  },
+  "per_product": [
+    {
+      "product": "1",
+      "faces": [
+        "back.jpeg",
+        "down.jpeg",
+        "front.jpeg",
+        "side1.jpeg",
+        "side2.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "country_of_origin": {
+          "found": true,
+          "value": "POLAND CPCB Reg",
+          "raw": "ORIGIN: POLAND CPCB Reg",
+          "confidence": 0.9999965933094892,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "net_quantity": {
+          "found": true,
+          "value": 40.7,
+          "unit": "g",
+          "source": "same_line",
+          "raw": "40.7 9",
+          "multipack": null,
+          "confidence": 0.9321313529001822,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": null,
+          "email": "india@ferrero.com",
+          "has_phone": false,
+          "has_email": true,
+          "confidence": 0.7,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "batch_no": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacturer": {
+          "found": true,
+          "raw": "MFD. IN POLAND BY: FERRERO POLSKA Sp. Z 0. 0. - UL. WIERTNICZA 126 - PLO2-952- Warsaw\nPoland.\nCOUNTRY OFORIGIN: POLAND CPCB Reg. No. 80-07-000-07-AAACF81108-22\nIMPORTED ININDIA BY: FERRERO INDA PVT. L",
+          "has_pin": false,
+          "pin": null,
+          "confidence": 0.6,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "mrp": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "best_before": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "unit_sale_price": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacture_date": {
+          "found": false,
+          "confidence": 0.0
+        }
+      },
+      "field_evidence": {
+        "country_of_origin": "back.jpeg",
+        "net_quantity": "back.jpeg",
+        "consumer_care": "back.jpeg",
+        "manufacturer": "back.jpeg"
+      },
+      "fields_found": 4,
+      "fields_total": 8,
+      "flags": [],
+      "elapsed_sec": 279.77
+    },
+    {
+      "product": "10",
+      "faces": [
+        "back.jpeg",
+        "front.jpeg",
+        "top.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "country_of_origin": {
+          "found": true,
+          "value": "CHIAN",
+          "raw": "MADE IN CHIAN",
+          "confidence": 0.9999791383743286,
+          "variant": "enhanced:easyocr",
+          "face": "back.jpeg"
+        },
+        "net_quantity": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": null,
+          "email": "e@DXAXETIRX.LTD",
+          "has_phone": false,
+          "has_email": true,
+          "confidence": 0.7,
+          "variant": "original:easyocr",
+          "face": "front.jpeg"
+        },
+        "batch_no": {
+          "found": true,
+          "value": "04",
+          "raw": "#\n68/726704",
+          "source": "inkjet",
+          "confidence": 0.5,
+          "variant": "enhanced:easyocr",
+          "face": "back.jpeg"
+        },
+        "manufacturer": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "mrp": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "best_before": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "unit_sale_price": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacture_date": {
+          "month": 1,
+          "year": 2007,
+          "raw": "1-2007",
+          "unanchored": true,
+          "confidence": 0.7801695142403102,
+          "found": true,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        }
+      },
+      "field_evidence": {
+        "country_of_origin": "back.jpeg",
+        "consumer_care": "front.jpeg",
+        "batch_no": "back.jpeg",
+        "manufacture_date": "back.jpeg"
+      },
+      "fields_found": 3,
+      "fields_total": 8,
+      "flags": [],
+      "elapsed_sec": 244.09
+    },
+    {
+      "product": "11",
+      "faces": [
+        "back.jpeg",
+        "front.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "country_of_origin": {
+          "found": true,
+          "value": "INDIA",
+          "raw": "MADEININDIA",
+          "confidence": 0.36897145752658633,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "net_quantity": {
+          "found": true,
+          "value": 225.0,
+          "unit": "g",
+          "source": "same_line",
+          "raw": "225 9",
+          "multipack": null,
+          "confidence": 0.9144691377068062,
+          "when_packed_qualifier": true,
+          "variant": "enhanced:easyocr",
+          "face": "back.jpeg"
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": "1800 10-22 221",
+          "email": "CARE@UNILEVER.CON",
+          "has_phone": true,
+          "has_email": true,
+          "confidence": 0.9,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "batch_no": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacturer": {
+          "found": true,
+          "raw": "MKTD BYHINDUSTAVUVLEVER\nLINITED (HUL)\nSAWANT MARG CHAKALA ANDHERL (E\nMUMBAI\n400099\n0HUL 2019. RINIS A REGISTERED TRADEMARK\n01+720;40.19/9\nSTORE INA COOL PLACE\nLEVERCARE OUERY\nFEEDBACK TOLL FREE: 1800 ",
+          "has_pin": true,
+          "pin": "400099",
+          "confidence": 0.85,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "mrp": {
+          "found": true,
+          "value": "01",
+          "format_ok": null,
+          "raw": "01+720;40.19/9",
+          "source": "inkjet_usp_pair",
+          "confidence": 0.45,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "best_before": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "unit_sale_price": {
+          "found": true,
+          "value": 0.09,
+          "per_unit": "g",
+          "raw": "₹ 0.09 / g (derived from MRP ₹20.0 / 225.0g)",
+          "derived": true,
+          "confidence": 0.75,
+          "variant": "enhanced:easyocr",
+          "face": "back.jpeg"
+        },
+        "manufacture_date": {
+          "month": 10,
+          "year": 2022,
+          "raw": "10-22",
+          "unanchored": true,
+          "confidence": 0.20922422257078688,
+          "found": true,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        }
+      },
+      "field_evidence": {
+        "country_of_origin": "back.jpeg",
+        "net_quantity": "back.jpeg",
+        "consumer_care": "back.jpeg",
+        "manufacturer": "back.jpeg",
+        "mrp": "back.jpeg",
+        "unit_sale_price": "back.jpeg",
+        "manufacture_date": "back.jpeg"
+      },
+      "fields_found": 7,
+      "fields_total": 8,
+      "flags": [
+        {
+          "rule": "R11(4)/Third Schedule",
+          "type": "when_packed_qualifier",
+          "detail": "Legal only for soaps, lotions, non-milk cream, camphor"
+        }
+      ],
+      "elapsed_sec": 115.02
+    }
+  ]
+}

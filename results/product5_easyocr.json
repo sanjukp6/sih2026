@@ -1,0 +1,81 @@
+[
+  {
+    "product": "product 5",
+    "faces": [
+      "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "WhatsApp Image 2026-08-24 at 10.02.47 PM.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "unit_sale_price": {
+        "found": true,
+        "value": 33.3,
+        "per_unit": "N",
+        "raw": "₹ 33.3 / N (derived from MRP ₹999.0 / 30.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": true,
+        "value": "999",
+        "format_ok": false,
+        "raw": "MRP. : 999",
+        "confidence": 0.6114165593467032,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 30.0,
+        "unit": "N",
+        "source": "same_line",
+        "raw": "30 patches",
+        "multipack": null,
+        "confidence": 0.5869886286561442,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "unit_sale_price": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "mrp": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "net_quantity": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+    },
+    "fields_found": 3,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R6(1)(e)",
+        "type": "mrp_format_nonstandard",
+        "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+      }
+    ],
+    "elapsed_sec": 79.98
+  }
+]

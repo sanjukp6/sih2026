@@ -1,0 +1,96 @@
+[
+  {
+    "product": "product 3",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "consumer_care": {
+        "found": true,
+        "phone": null,
+        "email": "PRO@NIVEA.com",
+        "has_phone": false,
+        "has_email": true,
+        "confidence": 0.7,
+        "variant": "original",
+        "face": "front.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "115",
+        "format_ok": null,
+        "raw": "115 9 + 53/ml",
+        "source": "inkjet_usp_pair",
+        "confidence": 0.45,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "01/26",
+        "unanchored": true,
+        "confidence": 0.2698767775867599,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MarleledbrNVElImialt Ldd ,\nQafiorich PhoerilarletCity\nOHEN\nKura\nlumbai,\nIahaasi lhmboon\nAt No. 88408\nQuen leedhck ContadtNVEA\n88ॅ08981/8.18\nCIREErcueatdboie addesso\nfozlazilgo Ccaecheiersdoroom\nNVEA\nP",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2029,
+        "raw": "01/29",
+        "source": "inkjet_block",
+        "confidence": 0.9684805618389527,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 75.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "75ml",
+        "multipack": null,
+        "confidence": 0.2076169103384018,
+        "variant": "original",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "front.jpeg",
+      "mrp": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "best_before": "back.jpeg",
+      "net_quantity": "back.jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 117.74
+  }
+]

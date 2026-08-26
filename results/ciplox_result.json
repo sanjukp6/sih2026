@@ -1,0 +1,64 @@
+[
+  {
+    "product": "product 1",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 10.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "10 ml",
+        "multipack": null,
+        "confidence": 0.12926840884869062,
+        "variant": "original",
+        "face": "front.jpeg"
+      },
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MId by CIPLALTD\nSP 917 9la Phaso Ill HIICO\nIndustial Aroa, Bhiwadi,\nDlsut Alwar (ajasthan)\nwill",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "net_quantity": "front.jpeg",
+      "manufacturer": "back.jpeg"
+    },
+    "fields_found": 2,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 103.17
+  }
+]

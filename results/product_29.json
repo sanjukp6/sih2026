@@ -1,0 +1,114 @@
+[
+  {
+    "product": "29",
+    "faces": [
+      "back.jpeg",
+      "down.jpeg",
+      "front.jpeg",
+      "side1.jpeg",
+      "side2.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MadeinIndia",
+        "confidence": 0.99,
+        "variant": "upscaled:rapidocr",
+        "face": "side2.jpeg",
+        "cross_face_agreement": 2
+      },
+      "mrp": {
+        "found": true,
+        "value": "844.00",
+        "format_ok": true,
+        "raw": "\n₹844.00",
+        "source": "embedded_price",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "01/26",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 16.88,
+        "per_unit": "ml",
+        "raw": "16.88PERML",
+        "confidence": 0.7586091596346635,
+        "variant": "denoised:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "ICHO-081",
+        "raw": "BATCHNO\n:ICHO-081",
+        "confidence": 0.8363552391529083,
+        "variant": "sharpened:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "+919372682623",
+        "email": "indiacare@indewild.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 50.0,
+        "unit": "ml",
+        "source": "anchored_same_line",
+        "raw": "50ml",
+        "multipack": null,
+        "confidence": 0.8752637295161977,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Manufactured By\nUSP/ml\nTerrai Natural ProductsPvt Ltd\n833UdyogVihar,PhaseV\nNetquantity:50ml\nGurgaon-122016(HR)",
+        "has_pin": true,
+        "pin": "122016",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2027,
+        "raw": "12/27",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "country_of_origin": "side2.jpeg",
+      "mrp": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "best_before": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 47.14
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "product": "product 3",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "01/26",
+        "unanchored": true,
+        "confidence": 0.2698767775867599,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 2.0,
+        "unit": "g",
+        "source": "same_line",
+        "raw": "2 9",
+        "multipack": null,
+        "confidence": 0.5426521358873515,
+        "variant": "original",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2029,
+        "raw": "01/29",
+        "source": "inkjet_block",
+        "confidence": 0.9684805618389527,
+        "found": true,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": true,
+        "value": "115",
+        "format_ok": null,
+        "raw": "115 9 + 53/ml",
+        "source": "inkjet_usp_pair",
+        "confidence": 0.45,
+        "variant": "enhanced",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacture_date": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "best_before": "back.jpeg",
+      "mrp": "back.jpeg"
+    },
+    "fields_found": 4,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 149.68
+  }
+]

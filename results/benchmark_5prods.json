@@ -1,0 +1,528 @@
+{
+  "summary": {
+    "products_total": 5,
+    "products_ok": 5,
+    "products_error": 0,
+    "field_recall": {
+      "mrp": {
+        "found": 3,
+        "total": 5,
+        "recall_pct": 60.0,
+        "avg_conf": 0.706
+      },
+      "net_quantity": {
+        "found": 4,
+        "total": 5,
+        "recall_pct": 80.0,
+        "avg_conf": 0.74
+      },
+      "manufacture_date": {
+        "found": 2,
+        "total": 5,
+        "recall_pct": 40.0,
+        "avg_conf": 0.385
+      },
+      "best_before": {
+        "found": 2,
+        "total": 5,
+        "recall_pct": 40.0,
+        "avg_conf": 0.753
+      },
+      "country_of_origin": {
+        "found": 3,
+        "total": 5,
+        "recall_pct": 60.0,
+        "avg_conf": 0.659
+      },
+      "manufacturer": {
+        "found": 4,
+        "total": 5,
+        "recall_pct": 80.0,
+        "avg_conf": 0.85
+      },
+      "consumer_care": {
+        "found": 5,
+        "total": 5,
+        "recall_pct": 100.0,
+        "avg_conf": 0.78
+      },
+      "unit_sale_price": {
+        "found": 2,
+        "total": 5,
+        "recall_pct": 40.0,
+        "avg_conf": 0.5
+      }
+    },
+    "overall_recall_pct": 62.5
+  },
+  "per_product": [
+    {
+      "product": "1",
+      "faces": [
+        "back.jpeg",
+        "down.jpeg",
+        "front.jpeg",
+        "side1.jpeg",
+        "side2.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "mrp": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "unit_sale_price": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": null,
+          "email": "india@ferrero.com",
+          "has_phone": false,
+          "has_email": true,
+          "confidence": 0.7,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "batch_no": {
+          "found": true,
+          "value": "F13",
+          "raw": "lot No. F13",
+          "confidence": 0.4918112769897875,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "manufacture_date": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacturer": {
+          "found": true,
+          "raw": "FERRERO INDA PVT. LTD. Regd. Off. & Factory:\nPlot No. F13, MIDC, Baramati, District Pune - 413133, Maharashtra, India.\nSssat\nNET WEIGHT:\n132 9\n(22 gx 6 NJ\nImporter Lic. No.\n10013022001381\nContact Cons",
+          "has_pin": true,
+          "pin": "413133",
+          "confidence": 0.85,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "best_before": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "net_quantity": {
+          "found": true,
+          "value": 132.0,
+          "unit": "g",
+          "source": "anchored_next_line",
+          "raw": "132 9",
+          "multipack": {
+            "raw": "22 gx6 "
+          },
+          "confidence": 0.7320325090186047,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "country_of_origin": {
+          "found": true,
+          "value": "POLAND",
+          "raw": "COUNTRY OFORIGIN: POLAND CPCB Reg",
+          "confidence": 0.6078898911922781,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        }
+      },
+      "field_evidence": {
+        "consumer_care": "back.jpeg",
+        "batch_no": "back.jpeg",
+        "manufacturer": "back.jpeg",
+        "net_quantity": "back.jpeg",
+        "country_of_origin": "back.jpeg"
+      },
+      "fields_found": 4,
+      "fields_total": 8,
+      "flags": [],
+      "elapsed_sec": 368.22
+    },
+    {
+      "product": "10",
+      "faces": [
+        "back.jpeg",
+        "front.jpeg",
+        "top.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "mrp": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "unit_sale_price": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": null,
+          "email": "e@DXAXETIRX.LTD",
+          "has_phone": false,
+          "has_email": true,
+          "confidence": 0.7,
+          "variant": "original:easyocr",
+          "face": "front.jpeg"
+        },
+        "batch_no": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacture_date": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacturer": {
+          "found": true,
+          "raw": "YIWUCITY OUZE STATIONERY CO.LTD\nBl7\nFut : JLfJGTILचR\nAdd\nqingyuan industrial park zhejiang China\ntLEia\n086-579-81 558874\nTel : 086-579-81558874\nTUFIR. 1TACE EN71*1.2.3ङ\nफ1J ज\n68/726704-2011\n6821 027-2",
+          "has_pin": true,
+          "pin": "558874",
+          "confidence": 0.85,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "best_before": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "net_quantity": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "country_of_origin": {
+          "found": true,
+          "value": "CHIAN",
+          "raw": "MADE IN CHIAN",
+          "confidence": 0.9999791383743286,
+          "variant": "enhanced:easyocr",
+          "face": "back.jpeg"
+        }
+      },
+      "field_evidence": {
+        "consumer_care": "front.jpeg",
+        "manufacturer": "back.jpeg",
+        "country_of_origin": "back.jpeg"
+      },
+      "fields_found": 3,
+      "fields_total": 8,
+      "flags": [],
+      "elapsed_sec": 199.39
+    },
+    {
+      "product": "11",
+      "faces": [
+        "back.jpeg",
+        "front.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "mrp": {
+          "found": true,
+          "value": "20",
+          "format_ok": false,
+          "raw": "₹ 20/\n",
+          "source": "inkjet_assembly",
+          "confidence": 0.5,
+          "variant": "original:easyocr",
+          "face": "front.jpeg"
+        },
+        "unit_sale_price": {
+          "found": true,
+          "value": 9.0,
+          "per_unit": "g",
+          "raw": "09/9",
+          "confidence": 0.25035158601454804,
+          "variant": "inverted:easyocr",
+          "face": "back.jpeg"
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": "1800 10-22 221",
+          "email": "CARE@UNILEVER.CON",
+          "has_phone": true,
+          "has_email": true,
+          "confidence": 0.9,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "batch_no": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacture_date": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacturer": {
+          "found": true,
+          "raw": "MKTD BYHINDUSTAVUVLEVER\nLINITED (HUL)\nSAWANT MARG CHAKALA ANDHERL (E\nMUMBAI\n400099\n0HUL 2019. RINIS A REGISTERED TRADEMARK\n01+720;40.19/9\nSTORE INA COOL PLACE\nLEVERCARE OUERY\nFEEDBACK TOLL FREE: 1800",
+          "has_pin": true,
+          "pin": "400099",
+          "confidence": 0.85,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "best_before": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "net_quantity": {
+          "found": true,
+          "value": 225.0,
+          "unit": "g",
+          "source": "anchored_next_line",
+          "raw": "225 9",
+          "multipack": null,
+          "confidence": 0.9144691377068062,
+          "when_packed_qualifier": true,
+          "variant": "enhanced:easyocr",
+          "face": "back.jpeg"
+        },
+        "country_of_origin": {
+          "found": true,
+          "value": "INDIA",
+          "raw": "MADEININDIA",
+          "confidence": 0.36897145752658633,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        }
+      },
+      "field_evidence": {
+        "mrp": "front.jpeg",
+        "unit_sale_price": "back.jpeg",
+        "consumer_care": "back.jpeg",
+        "manufacturer": "back.jpeg",
+        "net_quantity": "back.jpeg",
+        "country_of_origin": "back.jpeg"
+      },
+      "fields_found": 6,
+      "fields_total": 8,
+      "flags": [
+        {
+          "rule": "R11(4)/Third Schedule",
+          "type": "when_packed_qualifier",
+          "detail": "Legal only for soaps, lotions, non-milk cream, camphor"
+        },
+        {
+          "rule": "R6(1)(e)",
+          "type": "mrp_format_nonstandard",
+          "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+        }
+      ],
+      "elapsed_sec": 104.65
+    },
+    {
+      "product": "12",
+      "faces": [
+        "front.jpeg",
+        "side 3.jpeg",
+        "side1.jpeg",
+        "top.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "mrp": {
+          "found": true,
+          "value": "308.00",
+          "format_ok": true,
+          "raw": "RS. 308.00\nINCL.",
+          "confidence": 0.9899948732555722,
+          "variant": "denoised:easyocr",
+          "face": "top.jpeg"
+        },
+        "unit_sale_price": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": "1800-120-782-222",
+          "email": "pv@irokaapharma.com",
+          "has_phone": true,
+          "has_email": true,
+          "confidence": 0.9,
+          "variant": "original:easyocr",
+          "face": "side 3.jpeg"
+        },
+        "batch_no": {
+          "found": true,
+          "value": "1EV26008",
+          "raw": "B.N0.\n1EV26008",
+          "confidence": 0.8160100948068234,
+          "variant": "enhanced:easyocr",
+          "face": "top.jpeg"
+        },
+        "manufacture_date": {
+          "month": 4,
+          "year": 2020,
+          "raw": "APR-20",
+          "conf": 0.28836575428311073,
+          "confidence": 0.28836575428311073,
+          "found": true,
+          "variant": "denoised:easyocr",
+          "face": "top.jpeg"
+        },
+        "manufacturer": {
+          "found": true,
+          "raw": "Manujaciurod by\nTrolkaa Phariaceticals Ltd\nThol - 382 728 Cularal India",
+          "has_pin": true,
+          "pin": "382728",
+          "confidence": 0.85,
+          "variant": "enhanced:easyocr",
+          "face": "side1.jpeg"
+        },
+        "best_before": {
+          "month": 3,
+          "year": 2028,
+          "raw": "EXP. MAR-28",
+          "confidence": 0.6148124943269636,
+          "found": true,
+          "variant": "enhanced:easyocr",
+          "face": "top.jpeg"
+        },
+        "net_quantity": {
+          "found": true,
+          "value": 3.9,
+          "unit": "ml",
+          "source": "same_line",
+          "raw": "3.9 ml",
+          "multipack": null,
+          "confidence": 0.443389241134234,
+          "variant": "sharpened:easyocr",
+          "face": "front.jpeg"
+        },
+        "country_of_origin": {
+          "found": false,
+          "confidence": 0.0
+        }
+      },
+      "field_evidence": {
+        "mrp": "top.jpeg",
+        "consumer_care": "side 3.jpeg",
+        "batch_no": "top.jpeg",
+        "manufacture_date": "top.jpeg",
+        "manufacturer": "side1.jpeg",
+        "best_before": "top.jpeg",
+        "net_quantity": "front.jpeg"
+      },
+      "fields_found": 6,
+      "fields_total": 8,
+      "flags": [
+        {
+          "rule": "MANUAL_REVIEW",
+          "type": "cross_face_value_conflict",
+          "detail": "net_quantity: ['3.9ml (front.jpeg)', '5.0mg (side 3.jpeg)']"
+        }
+      ],
+      "elapsed_sec": 182.14
+    },
+    {
+      "product": "13",
+      "faces": [
+        "back.jpeg",
+        "fron.jpeg"
+      ],
+      "engine": "easyocr",
+      "fields": {
+        "mrp": {
+          "found": true,
+          "value": "999",
+          "format_ok": false,
+          "raw": "MRP.\n999",
+          "confidence": 0.627300731529838,
+          "variant": "inverted:easyocr",
+          "face": "back.jpeg"
+        },
+        "unit_sale_price": {
+          "found": true,
+          "value": 33.3,
+          "per_unit": "N",
+          "raw": "₹ 33.3 / N (derived from MRP ₹999.0 / 30.0N)",
+          "derived": true,
+          "confidence": 0.75,
+          "variant": "original:easyocr",
+          "face": "back.jpeg"
+        },
+        "consumer_care": {
+          "found": true,
+          "phone": null,
+          "email": "Vitamin@Minus.ion",
+          "has_phone": false,
+          "has_email": true,
+          "confidence": 0.7,
+          "variant": "sharpened:easyocr",
+          "face": "back.jpeg"
+        },
+        "batch_no": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "manufacture_date": {
+          "month": 1,
+          "year": 2027,
+          "day": 9,
+          "raw": "09-10-2027",
+          "conf": 0.48144873816276434,
+          "confidence": 0.48144873816276434,
+          "found": true,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "manufacturer": {
+          "found": false,
+          "confidence": 0.0
+        },
+        "best_before": {
+          "month": 1,
+          "year": 2027,
+          "day": 9,
+          "raw": "Exp date\n09-10-2027",
+          "confidence": 0.8910352258832521,
+          "found": true,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "net_quantity": {
+          "found": true,
+          "value": 30.0,
+          "unit": "N",
+          "source": "same_line",
+          "raw": "30 patches",
+          "multipack": null,
+          "confidence": 0.8710011731139178,
+          "variant": "denoised:easyocr",
+          "face": "back.jpeg"
+        },
+        "country_of_origin": {
+          "found": false,
+          "confidence": 0.0
+        }
+      },
+      "field_evidence": {
+        "mrp": "back.jpeg",
+        "unit_sale_price": "back.jpeg",
+        "consumer_care": "back.jpeg",
+        "manufacture_date": "back.jpeg",
+        "best_before": "back.jpeg",
+        "net_quantity": "back.jpeg"
+      },
+      "fields_found": 6,
+      "fields_total": 8,
+      "flags": [
+        {
+          "rule": "R6(1)(e)",
+          "type": "mrp_format_nonstandard",
+          "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+        }
+      ],
+      "elapsed_sec": 152.17
+    }
+  ]
+}

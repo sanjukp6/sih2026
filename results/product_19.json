@@ -1,0 +1,112 @@
+[
+  {
+    "product": "19",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "mrp": {
+        "found": true,
+        "value": "18.00",
+        "format_ok": false,
+        "raw": "MRP:18.00",
+        "confidence": 0.8710795700550079,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "found": true,
+        "relative": "36 monthsfromMFD",
+        "months": 36,
+        "years": null,
+        "raw": "Bestbefore36monthsfromMFD",
+        "confidence": 0.941994395520952,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 1.0,
+        "unit": "N",
+        "source": "anchored_same_line",
+        "raw": "1Unit",
+        "multipack": null,
+        "confidence": 0.9418634401785361,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "Made in India",
+        "confidence": 0.8904534493173871,
+        "variant": "denoised:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 18.0,
+        "per_unit": "N",
+        "raw": "₹ 18.0 / N (derived from MRP ₹18.0 / 1.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "raw": "MFD:10-25",
+        "confidence": 0.8871162593364715,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "18002003445\n",
+        "email": "consumercare@eveready.co.in",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Bestbefore36months fromMFD.\nEVEREADYINDUSTRIESINDIA LTD,\nEVEREADY INDUSTRIES INDIALTD.\nMRPisinclusiveofall taxes\nConsumer Care-address as above,Ph.18002003445\nEVEREADY INDUSTRIES INDIA LTD.\n2,RaineyP",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.65,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "mrp": "back.jpeg",
+      "best_before": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "manufacturer": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R6(1)(e)",
+        "type": "mrp_format_nonstandard",
+        "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+      }
+    ],
+    "elapsed_sec": 19.63
+  }
+]

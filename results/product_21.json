@@ -1,0 +1,72 @@
+[
+  {
+    "product": "21",
+    "faces": [
+      "back.jpeg",
+      "fro.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": true,
+        "value": "75",
+        "format_ok": true,
+        "raw": "includingWapper | 75-00",
+        "source": "split_line",
+        "confidence": 0.7345876824110746,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "INDIA",
+        "confidence": 0.6,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "BIET Co-operative Society Ltd\nBapuji Institute of Engineering and Technology\nDavanagere-577004.Karnataka -India.\n140PAGES\nPAGES\nincludingWapper\nMaximum\n75-00\nRetail Price",
+        "has_pin": true,
+        "pin": "577004",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "mrp": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "manufacturer": "back.jpeg"
+    },
+    "fields_found": 3,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 7.85
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "product": "product 5",
+    "faces": [
+      "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "WhatsApp Image 2026-08-24 at 10.02.47 PM.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": null,
+        "email": "Water@r.Center",
+        "has_phone": false,
+        "has_email": true,
+        "confidence": 0.7,
+        "variant": "denoised:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 33.3,
+        "per_unit": "N",
+        "raw": "₹ 33.3 / N (derived from MRP ₹999.0 / 30.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "manufacture_date": {
+        "month": 10,
+        "year": 2027,
+        "raw": "10-2027",
+        "unanchored": true,
+        "confidence": 0.3673576034184668,
+        "found": true,
+        "variant": "inverted:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 30.0,
+        "unit": "N",
+        "source": "same_line",
+        "raw": "30 patches",
+        "multipack": null,
+        "confidence": 0.5869886286561442,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": true,
+        "value": "999",
+        "format_ok": false,
+        "raw": "MRP.\n999",
+        "confidence": 0.627300731529838,
+        "variant": "inverted:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "unit_sale_price": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "manufacture_date": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "net_quantity": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg",
+      "mrp": "WhatsApp Image 2026-08-24 at 10.02.46 PM.jpeg"
+    },
+    "fields_found": 5,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R6(1)(e)",
+        "type": "mrp_format_nonstandard",
+        "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+      }
+    ],
+    "elapsed_sec": 191.53
+  }
+]

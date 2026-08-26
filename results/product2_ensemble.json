@@ -1,0 +1,113 @@
+[
+  {
+    "product": "product 2",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "paddleocr",
+    "fields": {
+      "mrp": {
+        "found": true,
+        "value": "470",
+        "format_ok": true,
+        "raw": "\n470]-",
+        "source": "inkjet_assembly",
+        "confidence": 0.5,
+        "variant": "enhanced:easyocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "raw": "01/25",
+        "unanchored": true,
+        "confidence": 0.9624779224395752,
+        "found": true,
+        "variant": "original:paddleocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 400.0,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "400 ml",
+        "multipack": null,
+        "confidence": 0.964190661907196,
+        "when_packed_qualifier": true,
+        "variant": "original:paddleocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "1-1-H",
+        "raw": "LOT NO.1-1-H",
+        "confidence": 0.9228909611701965,
+        "variant": "original:paddleocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MKTD BYLIC USER\nHINDUSTAN UNILEVER LINITED (HUL). @HUL 2023.\n@ VASELINE IS THE REGISTERED TRADE MARK OF UNILEVER PLC.\nMFG. BYHINDUSTANUNILEVER LTD.,\nUNIT\n8, PLOT NO. 1-(1-H), SEC.-1A,\nSIDCUL, RANIPUR,",
+        "has_pin": true,
+        "pin": "249403",
+        "confidence": 0.85,
+        "variant": "original:easyocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-10-22-221",
+        "email": "2023.@VASELINE.IS",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:easyocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": true,
+        "relative": "36 MONTHS",
+        "months": 36,
+        "years": null,
+        "raw": "EXPIRY 36 MONTHS",
+        "confidence": 0.7691878930997395,
+        "variant": "enhanced:easyocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADE ININDIA",
+        "confidence": 0.9643664360046387,
+        "variant": "enhanced:paddleocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "mrp": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "batch_no": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "best_before": "back.jpeg",
+      "country_of_origin": "back.jpeg"
+    },
+    "fields_found": 7,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R11(4)/Third Schedule",
+        "type": "when_packed_qualifier",
+        "detail": "Legal only for soaps, lotions, non-milk cream, camphor"
+      }
+    ],
+    "elapsed_sec": 475.97
+  }
+]

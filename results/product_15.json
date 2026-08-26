@@ -1,0 +1,77 @@
+[
+  {
+    "product": "15",
+    "faces": [
+      "back.jpeg",
+      "top.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "manufacturer": {
+        "found": true,
+        "raw": ",Gurugram,Haryana-122052.Incaseofany\nDugarOverseasPvt.Ltd,PlotNo.74Sector-4,IMT\nNo.,ExpiryMRP (incl.Ofalltaxes):See Sideof Tin\norcallontollfreeno.:1800-112-022.ForPackedon,Batch\nrepackingunitaddress,E",
+        "has_pin": true,
+        "pin": "122052",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-112-022",
+        "email": "care@dugaroverseas.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "GERMANY",
+        "raw": "madeinGermany",
+        "confidence": 0.9157312230059975,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "net_quantity": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": true,
+        "value": "repackingunitaddress",
+        "raw": "Batch\nrepackingunitaddress",
+        "confidence": 0.9144612085819245,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacturer": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "batch_no": "back.jpeg"
+    },
+    "fields_found": 3,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 19.42
+  }
+]

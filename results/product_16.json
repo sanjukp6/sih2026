@@ -1,0 +1,93 @@
+[
+  {
+    "product": "16",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "consumer_care": {
+        "found": true,
+        "phone": "+919836562100",
+        "email": "customercare@linclimited.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "raw": "MONTHANDYEAR\n03/2025",
+        "confidence": 0.901322236427894,
+        "found": true,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 2015.0,
+        "unit": "N",
+        "source": "same_line",
+        "raw": "2015UNIT",
+        "multipack": null,
+        "confidence": 0.8962750662314264,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 10.0,
+        "per_unit": "N",
+        "raw": "USP\n10.00FOR1N",
+        "confidence": 0.8809523365714333,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2025,
+        "raw": "03/2025",
+        "conf": 0.868117444217205,
+        "confidence": 0.868117444217205,
+        "found": true,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADEININDIA",
+        "confidence": 0.9054447064797083,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "consumer_care": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "best_before": "back.jpeg",
+      "country_of_origin": "back.jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 12.82
+  }
+]

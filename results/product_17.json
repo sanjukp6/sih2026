@@ -1,0 +1,106 @@
+[
+  {
+    "product": "17",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "net_quantity": {
+        "found": true,
+        "value": 11.0,
+        "unit": "N",
+        "source": "same_line",
+        "raw": "11n",
+        "multipack": null,
+        "confidence": 0.9045748896896839,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 8,
+        "year": 2019,
+        "raw": "Month&Yearof Import August2019",
+        "confidence": 0.9028336059662604,
+        "found": true,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "CHINA",
+        "raw": "Countryof Origin China",
+        "confidence": 0.875559143398119,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "500",
+        "format_ok": true,
+        "raw": "MRP:Rs 500",
+        "confidence": 0.8857442201936946,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 8,
+        "year": 2019,
+        "raw": "August2019",
+        "conf": 0.9028336059662604,
+        "confidence": 0.9028336059662604,
+        "found": true,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "18003453030\n",
+        "email": "info@nuevotechinduatries.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Upto150Mbps\nWireless Speed\nNUEVOTECHINDUSTRIESPVT.LTD\n242.4835GHZ\n-Frequency Range\n226/1.ACBoseRoadTrinity3EKolkata700020,India\n20dBm(MAXEIRP)\nTollFree:18003453030\nW/LTransmitPower\nOFDM/CCK/16-QAM/64-",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.65,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 45.45,
+        "per_unit": "N",
+        "raw": "₹ 45.45 / N (derived from MRP ₹500.0 / 11.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "net_quantity": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "mrp": "back.jpeg",
+      "best_before": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "unit_sale_price": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 22.48
+  }
+]

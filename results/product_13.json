@@ -1,0 +1,101 @@
+[
+  {
+    "product": "13",
+    "faces": [
+      "back.jpeg",
+      "fron.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "manufacturer": {
+        "found": true,
+        "raw": "Sold ByShivam International\nMfg.date;10-10-2025\nExp.date:09-10-2027\nMRP.:999/\nPackof30patches",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.65,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2027,
+        "day": 9,
+        "raw": "Exp.date:09-10-2027",
+        "confidence": 0.8604498356580734,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2025,
+        "day": 10,
+        "raw": "Mfg.dote;10-10-2025",
+        "confidence": 0.9005402863025666,
+        "found": true,
+        "variant": "inverted:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 33.3,
+        "per_unit": "N",
+        "raw": "₹ 33.3 / N (derived from MRP ₹999.0 / 30.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "999",
+        "format_ok": false,
+        "raw": "MRP:999",
+        "confidence": 0.8305115614618573,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 30.0,
+        "unit": "N",
+        "source": "same_line",
+        "raw": "30patches",
+        "multipack": null,
+        "confidence": 0.8790809288620949,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacturer": "back.jpeg",
+      "best_before": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "mrp": "back.jpeg",
+      "net_quantity": "back.jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "R6(1)(e)",
+        "type": "mrp_format_nonstandard",
+        "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+      }
+    ],
+    "elapsed_sec": 10.58
+  }
+]

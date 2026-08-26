@@ -1,0 +1,106 @@
+[
+  {
+    "product": "25",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2026,
+        "raw": "MANUFACTUREDON:01/2026",
+        "confidence": 0.9163241801054581,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "200.00",
+        "format_ok": true,
+        "raw": "MRP:RS.200.00INCL.OFALLTAXES",
+        "confidence": 0.8794486173268022,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "PHILIPPINES",
+        "raw": "COUNTRYOFORIGIN:PHILIPPINES",
+        "confidence": 0.9170767622334617,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 200.0,
+        "per_unit": "N",
+        "raw": "₹ 200.0 / N (derived from MRP ₹200.0 / 1.0N)",
+        "derived": true,
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "CASIOINDIACO.PVT.LTD\nA-41,FIRSTFLOORMCIE,MATHURAROADNEWDELHI-110044\nINCASEOFCONSUMERCOMPLAINTSCONTACT:\nCONSUMERCAREOFFICERATTHEABOVEADDRESS\nTEL.NO.:+918447114400,E-MAIL:casiocare@casio.co.in\nCOMMODITY",
+        "has_pin": true,
+        "pin": "110044",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 1.0,
+        "unit": "N",
+        "source": "anchored_next_line",
+        "raw": "1PIECE",
+        "multipack": null,
+        "confidence": 0.7930361373083932,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2026,
+        "raw": "01/2026",
+        "conf": 0.9163241801054581,
+        "confidence": 0.9163241801054581,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "+918447114400",
+        "email": "casiocare@casio.co.in",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacture_date": "back.jpeg",
+      "mrp": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "net_quantity": "back.jpeg",
+      "best_before": "back.jpeg",
+      "consumer_care": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 5.63
+  }
+]

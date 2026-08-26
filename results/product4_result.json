@@ -1,0 +1,106 @@
+[
+  {
+    "product": "product 4",
+    "faces": [
+      "WhatsApp Image 2026-08-24 at 10.02.16 PM.jpeg",
+      "WhatsApp Image 2026-08-24 at 10.02.17 PM (1).jpeg",
+      "WhatsApp Image 2026-08-24 at 10.02.17 PM.jpeg",
+      "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg"
+    ],
+    "engine": "easyocr",
+    "fields": {
+      "mrp": {
+        "found": true,
+        "value": "308.00",
+        "format_ok": true,
+        "raw": "MRP.RS. 308.00",
+        "confidence": 0.8263968427518203,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 4,
+        "year": 2024,
+        "raw": "MFG. APR 24",
+        "confidence": 0.27413898749291055,
+        "found": true,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg"
+      },
+      "best_before": {
+        "month": 3,
+        "year": 2028,
+        "raw": "EXP. MAR-28",
+        "confidence": 0.6148124943269636,
+        "found": true,
+        "variant": "enhanced:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg"
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-120-782-222",
+        "email": "pv@irokaapharma.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.17 PM (1).jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "1EV26008",
+        "raw": "B.N0.\n1EV26008",
+        "confidence": 0.8160100948068234,
+        "variant": "enhanced:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 3.9,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "3.9 ml",
+        "multipack": null,
+        "confidence": 0.2986970902905647,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.16 PM.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "Mfg. Lic No : G/617\nFor palienl infomaion leailel, please visil\nhips lwi olkaapharma neiPIIAOOO3A5 pdi\no Scan OR cod8.\nFor adverse\nreacilon\nreporting\nse dng\nTree no\n.1800-120-782-222 or Emall\nal pv@ir",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.6,
+        "variant": "original:easyocr",
+        "face": "WhatsApp Image 2026-08-24 at 10.02.17 PM (1).jpeg"
+      }
+    },
+    "field_evidence": {
+      "mrp": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg",
+      "manufacture_date": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg",
+      "best_before": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg",
+      "consumer_care": "WhatsApp Image 2026-08-24 at 10.02.17 PM (1).jpeg",
+      "batch_no": "WhatsApp Image 2026-08-24 at 10.02.18 PM.jpeg",
+      "net_quantity": "WhatsApp Image 2026-08-24 at 10.02.16 PM.jpeg",
+      "manufacturer": "WhatsApp Image 2026-08-24 at 10.02.17 PM (1).jpeg"
+    },
+    "fields_found": 6,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['3.9ml (WhatsApp Image 2026-08-24 at 10.02.16 PM.jpeg)', '5.0mg (WhatsApp Image 2026-08-24 at 10.02.17 PM (1).jpeg)']"
+      }
+    ],
+    "elapsed_sec": 233.21
+  }
+]

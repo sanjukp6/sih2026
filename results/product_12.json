@@ -1,0 +1,111 @@
+[
+  {
+    "product": "12",
+    "faces": [
+      "front.jpeg",
+      "side 3.jpeg",
+      "side1.jpeg",
+      "top.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "manufacturer": {
+        "found": true,
+        "raw": "Manufactured by:\nTroikaa Pharmaceuticals Ltd\nThol-382728,Gujarat,Inda",
+        "has_pin": true,
+        "pin": "382728",
+        "confidence": 0.99,
+        "variant": "original:rapidocr",
+        "face": "side1.jpeg",
+        "cross_face_agreement": 2
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-120-782-",
+        "email": "atpv@troikaapharma.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "original:rapidocr",
+        "face": "side 3.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 3.9,
+        "unit": "ml",
+        "source": "same_line",
+        "raw": "3.9ml",
+        "multipack": null,
+        "confidence": 0.8140540421009064,
+        "variant": "original:rapidocr",
+        "face": "front.jpeg"
+      },
+      "manufacture_date": {
+        "month": 4,
+        "year": 2026,
+        "raw": "MFG.APR-26",
+        "confidence": 0.8984799114140597,
+        "found": true,
+        "variant": "denoised:rapidocr",
+        "face": "top.jpeg"
+      },
+      "batch_no": {
+        "found": true,
+        "value": "1EV26008",
+        "raw": "B.NO.1EV26008",
+        "confidence": 0.8897486754826137,
+        "variant": "enhanced:rapidocr",
+        "face": "top.jpeg"
+      },
+      "country_of_origin": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 78.97,
+        "per_unit": "ml",
+        "derived": true,
+        "confidence": 0.81
+      },
+      "best_before": {
+        "month": 3,
+        "year": 2028,
+        "raw": "EXP.MAR-28",
+        "confidence": 0.8717928257855502,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "top.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "308.00",
+        "format_ok": true,
+        "raw": "MRP.RS.308.00\nINCL.ALLTAXES",
+        "confidence": 0.8993196785449982,
+        "variant": "original:rapidocr",
+        "face": "top.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacturer": "side1.jpeg",
+      "consumer_care": "side 3.jpeg",
+      "net_quantity": "front.jpeg",
+      "manufacture_date": "top.jpeg",
+      "batch_no": "top.jpeg",
+      "best_before": "top.jpeg",
+      "mrp": "top.jpeg",
+      "unit_sale_price": "derived"
+    },
+    "fields_found": 7,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['3.9ml (front.jpeg)', '5.0mg (side 3.jpeg)']"
+      }
+    ],
+    "elapsed_sec": 13.53
+  }
+]

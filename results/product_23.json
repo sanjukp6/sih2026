@@ -1,0 +1,68 @@
+[
+  {
+    "product": "23",
+    "faces": [
+      "back.jpeg",
+      "down.jpeg",
+      "front.jpeg",
+      "top.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "consumer_care": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacturer": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "unit_sale_price": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "mrp": {
+        "found": true,
+        "value": "228",
+        "format_ok": true,
+        "raw": "(INCL.ALL TAXES) | 228",
+        "source": "split_line",
+        "confidence": 0.7453610301017761,
+        "variant": "denoised:rapidocr",
+        "face": "top.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "Manufactured in India by",
+        "confidence": 0.8534071491314814,
+        "variant": "upscaled:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "best_before": {
+        "found": false,
+        "confidence": 0.0
+      }
+    },
+    "field_evidence": {
+      "mrp": "top.jpeg",
+      "country_of_origin": "back.jpeg"
+    },
+    "fields_found": 2,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 13.08
+  }
+]

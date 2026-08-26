@@ -1,0 +1,116 @@
+[
+  {
+    "product": "14",
+    "faces": [
+      "down.jpeg",
+      "front.jpeg",
+      "side 2.jpeg",
+      "side1.jpeg",
+      "top.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "manufacture_date": {
+        "month": 5,
+        "year": 2023,
+        "raw": "MAY2023",
+        "conf": 0.9171139817488821,
+        "confidence": 0.99,
+        "found": true,
+        "variant": "upscaled:rapidocr",
+        "face": "side 2.jpeg",
+        "cross_face_agreement": 3
+      },
+      "batch_no": {
+        "found": true,
+        "value": "U2384003X",
+        "raw": "LOT:U2384003X",
+        "confidence": 0.8271581189973014,
+        "variant": "enhanced:rapidocr",
+        "face": "side1.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "LifeScan Medical Devices\nIndia,Private Limited,\nH.No.476,Warehouse#4\nBGR Reality Logistics\nthe\nIndustrial Park,Village\nVahuli,Taluka Bhiwandi,\nNH-3Mumbai Nasik\nHighway,District-Thane\nOPENHERE\nMaharash",
+        "has_pin": true,
+        "pin": "421302",
+        "confidence": 0.99,
+        "variant": "original:rapidocr",
+        "face": "side 2.jpeg",
+        "cross_face_agreement": 2
+      },
+      "mrp": {
+        "found": true,
+        "value": "10",
+        "format_ok": true,
+        "raw": "(batteriesincluded) | .10Sterilelancets",
+        "source": "split_line",
+        "confidence": 0.9035342617167367,
+        "variant": "denoised:rapidocr",
+        "face": "side1.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "CHINA",
+        "raw": "Country of Origin- China",
+        "confidence": 0.99,
+        "variant": "original:rapidocr",
+        "face": "side 2.jpeg",
+        "cross_face_agreement": 3
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 1.0,
+        "per_unit": "N",
+        "derived": true,
+        "confidence": 0.9
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800225544\n",
+        "email": "contact.in@onetouch.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "rectified:rapidocr",
+        "face": "side 2.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 10.0,
+        "unit": "N",
+        "source": "same_line",
+        "raw": "10strips",
+        "multipack": null,
+        "confidence": 0.9137681573629379,
+        "variant": "enhanced:rapidocr",
+        "face": "front.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2027,
+        "raw": "11/2027",
+        "conf": 0.8788568178812662,
+        "confidence": 0.8788568178812662,
+        "found": true,
+        "variant": "denoised:rapidocr",
+        "face": "side1.jpeg"
+      }
+    },
+    "field_evidence": {
+      "manufacture_date": "side 2.jpeg",
+      "batch_no": "side1.jpeg",
+      "manufacturer": "side 2.jpeg",
+      "mrp": "side1.jpeg",
+      "country_of_origin": "side 2.jpeg",
+      "consumer_care": "side 2.jpeg",
+      "net_quantity": "front.jpeg",
+      "best_before": "side1.jpeg",
+      "unit_sale_price": "derived"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 39.51
+  }
+]

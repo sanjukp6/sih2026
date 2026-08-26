@@ -1,0 +1,105 @@
+[
+  {
+    "product": "11",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "net_quantity": {
+        "found": true,
+        "value": 225.0,
+        "unit": "g",
+        "source": "anchored_same_line",
+        "raw": "225g",
+        "multipack": null,
+        "confidence": 0.8853227212315514,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "MADEININDIA",
+        "confidence": 0.946916704084359,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "30.11",
+        "format_ok": true,
+        "raw": "\n#30.11",
+        "source": "embedded_price",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "batch_no": {
+        "found": false,
+        "confidence": 0.0
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2010,
+        "raw": "00/10",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "DETERGENTCAKE.MADEININDIA.MKTD.BYHINDUSTANUNILEVER\nLIMITED(HUL),B.D.SAWANT MARGCHAKALA.ANDHERI(E)\nD下₹20:0.09/g\nMUMBAI400099.HUL2019.RINISAREGISTEREDTRADEMARK\nSTOREINACOOLPLACE.\nLEVERCARE-QUERY/FEEDBA",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.65,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 0.09,
+        "per_unit": "g",
+        "raw": "0.09/g",
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "1800-10-22-221",
+        "email": "LEVER.CARE@UNILEVER.COM",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "enhanced:rapidocr",
+        "face": "back.jpeg"
+      },
+      "best_before": {
+        "month": 1,
+        "year": 2022,
+        "raw": "22/22",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "net_quantity": "back.jpeg",
+      "country_of_origin": "back.jpeg",
+      "mrp": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "best_before": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [],
+    "elapsed_sec": 11.14
+  }
+]

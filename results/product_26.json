@@ -1,0 +1,125 @@
+[
+  {
+    "product": "26",
+    "faces": [
+      "back.jpeg",
+      "front.jpeg",
+      "side1.jpeg",
+      "side2.jpeg",
+      "top.jpeg"
+    ],
+    "engine": "rapidocr",
+    "fields": {
+      "best_before": {
+        "month": 1,
+        "year": 2007,
+        "raw": "79/07",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacture_date": {
+        "month": 1,
+        "year": 2007,
+        "raw": "79/07",
+        "confidence": 0.8,
+        "found": true,
+        "variant": "adaptive:rapidocr",
+        "face": "back.jpeg"
+      },
+      "consumer_care": {
+        "found": true,
+        "phone": "9819860460",
+        "email": "Ph.+918527732632malinfo@muscleblaze.com",
+        "has_phone": true,
+        "has_email": true,
+        "confidence": 0.9,
+        "variant": "denoised:rapidocr",
+        "face": "back.jpeg"
+      },
+      "unit_sale_price": {
+        "found": true,
+        "value": 5.55,
+        "per_unit": "g",
+        "raw": "5.55/9",
+        "confidence": 0.75,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "mrp": {
+        "found": true,
+        "value": "27.78",
+        "format_ok": false,
+        "raw": "20.01\n27.78",
+        "source": "embedded_price",
+        "confidence": 0.85,
+        "variant": "original:rapidocr",
+        "face": "back.jpeg"
+      },
+      "manufacturer": {
+        "found": true,
+        "raw": "MARKETED BY:Bright LifecarePVLLtd\nForMarketedBy&ManufacturedByAddress,scantheQRcode\nINDIVIDUAL SACHETNOTTOBESOLDLOOSE\nFormoredetailsofmanufacture,readthfirsttwocharactersftheBatchNo.ndscantheQRCod\nFor",
+        "has_pin": false,
+        "pin": null,
+        "confidence": 0.65,
+        "variant": "denoised:rapidocr",
+        "face": "back.jpeg"
+      },
+      "net_quantity": {
+        "found": true,
+        "value": 15.0,
+        "unit": "g",
+        "source": "same_line",
+        "raw": "15g",
+        "multipack": null,
+        "confidence": 0.74526526927948,
+        "variant": "original:rapidocr",
+        "face": "side2.jpeg"
+      },
+      "country_of_origin": {
+        "found": true,
+        "value": "INDIA",
+        "raw": "INDIA",
+        "confidence": 0.75,
+        "variant": "adaptive:rapidocr",
+        "face": "back.jpeg",
+        "cross_face_agreement": 2
+      },
+      "batch_no": {
+        "found": true,
+        "value": "81906198986046",
+        "raw": "Batch No.\n81906198986046",
+        "confidence": 0.8464160044987996,
+        "variant": "upscaled1.6:rapidocr",
+        "face": "back.jpeg"
+      }
+    },
+    "field_evidence": {
+      "best_before": "back.jpeg",
+      "manufacture_date": "back.jpeg",
+      "consumer_care": "back.jpeg",
+      "unit_sale_price": "back.jpeg",
+      "mrp": "back.jpeg",
+      "manufacturer": "back.jpeg",
+      "net_quantity": "side2.jpeg",
+      "country_of_origin": "back.jpeg",
+      "batch_no": "back.jpeg"
+    },
+    "fields_found": 8,
+    "fields_total": 8,
+    "flags": [
+      {
+        "rule": "MANUAL_REVIEW",
+        "type": "cross_face_value_conflict",
+        "detail": "net_quantity: ['1.0N (back.jpeg)', '15.0g (side2.jpeg)']"
+      },
+      {
+        "rule": "R6(1)(e)",
+        "type": "mrp_format_nonstandard",
+        "detail": "MRP present but not in the 4 approved tax-inclusive formats"
+      }
+    ],
+    "elapsed_sec": 88.53
+  }
+]
